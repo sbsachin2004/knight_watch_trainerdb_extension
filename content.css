@@ -1,0 +1,175 @@
+/* Knight Watch — injected UI styles. All selectors prefixed .kw- to avoid clashing with TrainerDB's own CSS. */
+
+.kw-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translate(-50%, 12px);
+  background: #0f172a;
+  color: #ecfdf5;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  z-index: 2147483647;
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  max-width: 320px;
+}
+.kw-toast--show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* Command palette */
+.kw-palette-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 20, 16, 0.55);
+  backdrop-filter: blur(2px);
+  z-index: 2147483646;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 12vh;
+  font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.kw-palette {
+  width: min(560px, 90vw);
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  overflow: hidden;
+  border: 1px solid #d1fae5;
+}
+.kw-palette-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #10b981;
+  color: #ffffff;
+  font-weight: 600;
+}
+.kw-palette-hint {
+  font-weight: 400;
+  font-size: 12px;
+  opacity: 0.85;
+}
+.kw-palette-input {
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 14px 16px;
+  font-size: 15px;
+  outline: none;
+}
+.kw-palette-list {
+  max-height: 320px;
+  overflow-y: auto;
+  padding: 6px;
+}
+.kw-palette-item {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #0f172a;
+  text-decoration: none;
+  font-size: 14px;
+}
+.kw-palette-item:hover {
+  background: #ecfdf5;
+  color: #047857;
+}
+.kw-palette-empty {
+  padding: 16px;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* Profile completion widget */
+.kw-profile-widget {
+  position: fixed;
+  top: 84px;
+  right: 20px;
+  width: 240px;
+  background: #ffffff;
+  border: 1px solid #d1fae5;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(16, 185, 129, 0.18);
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  z-index: 2147483000;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+.kw-profile-widget--collapsed {
+  transform: translateX(280px);
+}
+.kw-profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #10b981;
+  color: #fff;
+  padding: 8px 10px;
+  font-weight: 600;
+}
+.kw-profile-close {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0 2px;
+}
+.kw-profile-bar-track {
+  height: 6px;
+  background: #e5e7eb;
+}
+.kw-profile-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #10b981, #34d399);
+}
+.kw-profile-body {
+  padding: 8px 10px;
+}
+.kw-profile-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+  color: #374151;
+}
+.kw-row-done { color: #059669; }
+.kw-row-todo { color: #b45309; }
+.kw-profile-tip {
+  padding: 8px 10px;
+  background: #f0fdf4;
+  color: #047857;
+  font-style: italic;
+  border-top: 1px solid #d1fae5;
+}
+
+/* Save-page floating action button */
+.kw-save-fab {
+  position: fixed;
+  bottom: 24px;
+  right: 20px;
+  background: #10b981;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 16px;
+  font: 600 13px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(16, 185, 129, 0.35);
+  z-index: 2147483000;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.kw-save-fab:hover {
+  transform: translateY(-2px);
+}
+.kw-save-fab--saved {
+  background: #047857;
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Knight Watch</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="pop-header">
+    <div class="pop-brand">
+      <span class="pop-glyph">&#9822;</span>
+      <div>
+        <div class="pop-title">Knight Watch</div>
+        <div class="pop-subtitle">TrainerDB companion</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pop-main">
+    <section class="pop-section" id="not-on-site" hidden>
+      <p class="pop-empty">Open <strong>trainerdb.com</strong> to use Knight Watch — quick nav, saved listings, and profile tracking activate there.</p>
+    </section>
+
+    <section class="pop-section" id="on-site">
+      <div class="pop-actions">
+        <button id="open-palette" class="pop-btn pop-btn--primary">Open quick nav (&#8963;&#8679;K)</button>
+      </div>
+
+      <h2 class="pop-heading">Saved pages <span id="saved-count" class="pop-count">0</span></h2>
+      <ul id="saved-list" class="pop-list"></ul>
+      <p id="saved-empty" class="pop-empty" hidden>Nothing saved yet. Click "☆ Save this page" on any TrainerDB job post or profile.</p>
+      <button id="clear-saved" class="pop-btn pop-btn--ghost" hidden>Clear all</button>
+    </section>
+  </main>
+
+  <footer class="pop-footer">Built for TrainerDB &middot; not affiliated with TrainerDB</footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
